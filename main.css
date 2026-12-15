@@ -1,0 +1,19 @@
+#myvideo{
+    position: fixed;
+    min-width: 100%;
+    min-height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+
+h1{
+    color: red;
+    font-size: x-large;
+}
+
+p{
+    color: greenyellow;
+    font-size: larger;
+}
